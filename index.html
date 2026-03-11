@@ -92,7 +92,25 @@
       border-radius: 8px;
       padding: 24px 28px;
       margin-bottom: 16px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
     }
+
+    .story-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-top: 2px;
+    }
+
+    .story-content { flex: 1; min-width: 0; }
 
     .story-header {
       display: flex;
@@ -231,101 +249,130 @@
       These are some of their stories.
     </p>
     <div class="hero-note">
-      Google bans developers for legitimate reasons every day. This page is not about them. This is about the false positives — legitimate developers and apps destroyed by opaque, automated decisions with no recourse.
+      Google bans developers for legitimate reasons every day. This page is not about them. This is about the false positives. Legitimate developers and apps destroyed by opaque, automated decisions with no recourse.
     </div>
   </section>
 
   <section class="stories">
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">Simple Keyboard</span>
-        <span class="story-tag tag-terminated">Account terminated</span>
+      <div class="story-icon">&#9000;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">Simple Keyboard</span>
+          <span class="story-tag tag-terminated">Account terminated</span>
+        </div>
+        <p class="story-body">
+          Open-source keyboard with no ads and no tracking. Someone cloned the code and published spam versions. Google banned the original developer for it. No warning. No appeal.
+        </p>
+        <p class="story-quote">The account is unblocked without any additional steps taken. As no details were provided for cause of the takedown, my guess is this was a mistake on Google's side.</p>
+        <div class="story-source"><a href="https://github.com/rkkr/simple-keyboard/issues/333">Source: GitHub</a></div>
       </div>
-      <p class="story-body">
-        Free, open-source keyboard app. Developer permanently banned with zero explanation. Community's best theory: malicious actors republished the open-source code as spam, and Google's system associated the original developer with those clones.
-      </p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=30125829">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">Raya Games</span>
-        <span class="story-tag tag-terminated">Account terminated</span>
+      <div class="story-icon">&#127918;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">Raya Games</span>
+          <span class="story-tag tag-terminated">Account terminated</span>
+        </div>
+        <p class="story-body">
+          An employee left the company two years ago. Their personal account got banned. Google's system decided the accounts were "associated" and terminated the entire company.
+        </p>
+        <p class="story-quote">The risk of something going wrong with Google and that metastasizing to my personal account... is huge.</p>
+        <div class="story-source"><a href="https://news.ycombinator.com/item?id=30855065">Source: Hacker News (1,668 points)</a></div>
       </div>
-      <p class="story-body">
-        Entire company account terminated because a former employee — who left two years prior — had their own separate account banned. Google's automated system deemed them "associated."
-      </p>
-      <p class="story-quote">The risk of something going wrong with Google and that metastasizing to my personal account... is huge.</p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=30855065">Source: Hacker News (1,668 points)</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">Catima</span>
-        <span class="story-tag tag-rejected">Rejected</span>
+      <div class="story-icon">&#128179;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">Catima</span>
+          <span class="story-tag tag-rejected">Rejected</span>
+        </div>
+        <p class="story-body">
+          Google's bot translated the Spanish word "Libre" (freedom) as "Free" and rejected the app for false advertising. Then it demanded login credentials for an app with no login.
+        </p>
+        <p class="story-quote">I spent four full days trying to teach Google staff how a dictionary worked.</p>
+        <div class="story-source"><a href="https://news.ycombinator.com/item?id=29967404">Source: Hacker News</a></div>
       </div>
-      <p class="story-body">
-        Developer Sylvia Vanos spent four full days teaching Google staff how a dictionary worked. Google's bot machine-translated the Spanish "Tarjeta Libre" (meaning freedom) into "Free Card Wallet" and rejected the app for falsely claiming it was free. The bot also demanded login credentials for an app with no login.
-      </p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=29967404">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">Syncthing</span>
-        <span class="story-tag tag-blocked">Blocked</span>
+      <div class="story-icon">&#128260;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">Syncthing</span>
+          <span class="story-tag tag-blocked">Discontinued</span>
+        </div>
+        <p class="story-body">
+          File sync app rejected for requesting filesystem access. A file sync app. The maintainer eventually discontinued the Android app entirely.
+        </p>
+        <p class="story-quote">I won't play the game of pointless email ping-pong anymore. I'll just keep releasing and they'll probably keep rejecting.</p>
+        <div class="story-source"><a href="https://github.com/syncthing/syncthing-android/issues/2064">Source: GitHub</a></div>
       </div>
-      <p class="story-body">
-        File sync app blocked for requesting filesystem access permissions — the one permission a file sync app fundamentally needs. Maintainer stopped bothering to appeal after repeated insubstantial rejections.
-      </p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=40938036">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">WireGuard</span>
-        <span class="story-tag tag-removed">Removed</span>
+      <div class="story-icon">&#128272;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">WireGuard</span>
+          <span class="story-tag tag-removed">Removed</span>
+        </div>
+        <p class="story-body">
+          VPN app with 50,000+ installs removed for including a donation link. Google does not support donations through its billing system but also bans linking to external donation pages. There is no way to let users tip you.
+        </p>
+        <p class="story-quote">They reinstated the app without the donation link. Officially, Google has not communicated at all with us about it.</p>
+        <div class="story-source"><a href="https://news.ycombinator.com/item?id=21268389">Source: Hacker News</a></div>
       </div>
-      <p class="story-body">
-        VPN app with 50,000+ installs removed for including a donation link. Google's billing system doesn't support donations, but Google also bans linking to external donation pages. Developers can't accept tips from their own users.
-      </p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=21268389">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">SECUSO (30+ apps)</span>
-        <span class="story-tag tag-removed">Removed</span>
+      <div class="story-icon">&#127891;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">SECUSO</span>
+          <span class="story-tag tag-removed">30+ apps removed</span>
+        </div>
+        <p class="story-body">
+          A university research group built 30+ educational security apps. Offline, self-contained, worked perfectly. Google delisted them all for not targeting the latest SDK. The apps did not need updates. Google disagreed.
+        </p>
+        <p class="story-quote">It already feels like I spend too much time each year updating SDK. I can't imagine updating 30.</p>
+        <div class="story-source"><a href="https://news.ycombinator.com/item?id=44754523">Source: Hacker News</a></div>
       </div>
-      <p class="story-body">
-        A research group at Karlsruhe Institute of Technology removed 30+ educational security apps. Google requires targeting new SDKs annually — even for self-contained, offline tools that need no updates and worked perfectly.
-      </p>
-      <p class="story-quote">It already feels like I spend too much time each year updating SDK. I can't imagine updating 30.</p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=44754523">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">Pushbullet</span>
-        <span class="story-tag tag-rejected">Rejected repeatedly</span>
+      <div class="story-icon">&#128232;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">Pushbullet</span>
+          <span class="story-tag tag-rejected">Rejected repeatedly</span>
+        </div>
+        <p class="story-body">
+          Rejected over and over by an ML model nobody can inspect. Changing "Tutorial &amp; Rules" to "In app Tutorial &amp; Rules" in the description got past the bot. Each rejection delisted the live app, costing days of revenue.
+        </p>
+        <p class="story-quote">Your app simply didn't look enough like the training data. Unfortunately, we do not have access to the training data.</p>
+        <div class="story-source"><a href="https://news.ycombinator.com/item?id=33361311">Source: Hacker News</a></div>
       </div>
-      <p class="story-body">
-        After becoming "experts on Google Play policy violations," they discovered rejections are based on ML training data nobody can see. Changing "Tutorial &amp; Rules" to "In app Tutorial &amp; Rules" got past the bot. Each rejection delisted their live app, costing days of revenue.
-      </p>
-      <p class="story-quote">Your app simply didn't look enough like the training data. Unfortunately, we do not have access to the training data.</p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=33361311">Source: Hacker News</a></div>
     </article>
 
     <article class="story">
-      <div class="story-header">
-        <span class="story-app">VLC</span>
-        <span class="story-tag tag-blocked">Blocked</span>
+      <div class="story-icon">&#9654;</div>
+      <div class="story-content">
+        <div class="story-header">
+          <span class="story-app">VLC</span>
+          <span class="story-tag tag-blocked">Blocked since 2023</span>
+        </div>
+        <p class="story-body">
+          The most popular open-source media player in the world. Cannot update on Android because Google demands their private signing key. No key, no updates. Millions of users are stuck on an old version.
+        </p>
+        <p class="story-quote">Either we give them our private signing keys, or we drop support for our users. Sending Google our private key is a no-go.</p>
+        <div class="story-source"><a href="https://x.com/videolan/status/1771102415279763909">Source: VideoLAN on X</a></div>
       </div>
-      <p class="story-body">
-        Since 2021, Google requires all apps to use App Bundles — meaning Google holds your signing key, not you. VLC couldn't update their Android app without either surrendering their private signing key to Google or stranding millions of existing users.
-      </p>
-      <div class="story-source"><a href="https://news.ycombinator.com/item?id=39827828">Source: Hacker News</a></div>
     </article>
 
   </section>
